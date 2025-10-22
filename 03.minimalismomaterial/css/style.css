@@ -1,0 +1,126 @@
+
+body{
+    background-image: url("../images/bg.png");
+    border-top: solid 20px;
+}
+
+.inicio{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin-top: 30px;
+    border-top: 1px solid;
+    border-bottom: 1px solid;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+nav li {
+    margin-right: 40px; 
+}
+
+li.selected{
+    color: rgb(233, 12, 12);
+}
+
+header h1{
+    color: rgb(233, 12, 12);
+}
+
+header{
+    text-align: left;
+    padding-top: 30;
+
+}
+
+section{
+    margin-top: 20px;
+
+    overflow: hidden;
+}
+
+section article{
+    float: left;
+    width: 30%;
+    box-sizing: border-box;
+    margin-left: 50px;
+}
+
+
+section article img{
+    width: 100%;
+}
+
+.parrafo{
+    display: flex;
+    flex-direction: row;
+}
+
+.general{
+    margin-left: 180px;
+    margin-right: 180px;
+    color: gray;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    
+}
+
+
+
+section article .cuadro{
+    margin-left: 30px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    height: 30px;
+    width: 100px;
+    margin-top: 10px;
+}
+.titulo1{
+    font-size: 30px;
+}
+
+.titulo2{
+    font-size: 20px;
+}
+
+article div img{
+    width: 90%;
+    margin: 20px;
+}
+
+.fondo{
+    border: solid 1px;
+    background-color: white;
+}
+
+.rojo{
+    color: rgb(233, 12, 12);
+}
+
+.base{
+    background-color: black;
+    flex-direction: row;
+    display: flex;
+    justify-content: space-between;
+}
+
+.base p{
+    color:rgb(255, 255, 255);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-right: 400px; 
+    margin-left: 120px;
+}
+
+.margen2{
+    margin-top: 30px;
+}
